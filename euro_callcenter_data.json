@@ -1,0 +1,239 @@
+{
+  "colombia_cities": [
+    { "id_ciudad": 1, "Municipio": "Barbosa", "Value": "5-17" },
+    { "id_ciudad": 2, "Municipio": "Barranquilla", "Value": "8-123" },
+    { "id_ciudad": 3, "Municipio": "Bello", "Value": "5-18" },
+    { "id_ciudad": 4, "Municipio": "Caldas", "Value": "5-26" },
+    { "id_ciudad": 5, "Municipio": "Copacabana", "Value": "5-40" },
+    { "id_ciudad": 6, "Municipio": "Envigado", "Value": "5-46" },
+    { "id_ciudad": 7, "Municipio": "Girardota", "Value": "5-49" },
+    { "id_ciudad": 8, "Municipio": "Itagui", "Value": "5-57" },
+    { "id_ciudad": 9, "Municipio": "La Estrella", "Value": "5-62" },
+    { "id_ciudad": 10, "Municipio": "Medellín", "Value": "5-1" },
+    { "id_ciudad": 11, "Municipio": "Montería", "Value": "23-415" },
+    { "id_ciudad": 12, "Municipio": "Rionegro", "Value": "5-83" },
+    { "id_ciudad": 13, "Municipio": "Sabaneta", "Value": "5-85" }
+  ],
+  
+  "euro_stores": [
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Calle 9 Sur # 50FF-120, Centro Comercial Arkadia",
+      "NombreOficial": "Euro Arkadia",
+      "OptionValue": "4",
+      "call_center_name": "ARKADIA",
+      "lat": 6.192238,
+      "lon": -75.569868
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Carrera 65 # 2A-125, Centro Comercial La Mayorista",
+      "NombreOficial": "Euro La Mayorista",
+      "OptionValue": "3",
+      "call_center_name": "LA MAYORISTA",
+      "lat": 6.210966,
+      "lon": -75.588427
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Carrera 81 # 33AA - 40",
+      "NombreOficial": "Euro Laureles",
+      "OptionValue": "10",
+      "call_center_name": "LAURELES",
+      "lat": 6.237048,
+      "lon": -75.599588
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Calle 17 # 83-130",
+      "NombreOficial": "Euro Frontera",
+      "OptionValue": "1",
+      "call_center_name": "FRONTERA",
+      "lat": 6.250298,
+      "lon": -75.539138
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Carrera 84 # 10AA - 30",
+      "NombreOficial": "Euro Loma de Los Bernal",
+      "OptionValue": "12",
+      "call_center_name": "LOMA DE LOS BERNAL",
+      "lat": 6.235156,
+      "lon": -75.534052
+    },
+    {
+      "Municipio": "Envigado",
+      "Direccion": "Carrera 43A # 38 Sur - 155",
+      "NombreOficial": "Euro Lo Nuestro",
+      "OptionValue": "16",
+      "call_center_name": "LO NUESTRO",
+      "lat": 6.169102,
+      "lon": -75.589349
+    },
+    {
+      "Municipio": "Sabaneta",
+      "Direccion": "Calle 75 Sur # 45 - 98",
+      "NombreOficial": "Euro Sabaneta",
+      "OptionValue": "2",
+      "call_center_name": "SABANETA",
+      "lat": 6.150176,
+      "lon": -75.619433
+    },
+    {
+      "Municipio": "Itagüí",
+      "Direccion": "Carrera 50A # 47-49",
+      "NombreOficial": "Euro Itagüí",
+      "OptionValue": "18",
+      "call_center_name": "ITAGUI",
+      "lat": 6.171548,
+      "lon": -75.611579
+    },
+    {
+      "Municipio": "Rionegro",
+      "Direccion": "Kilómetro 2 Vía Llanogrande, Centro Comercial Jardines",
+      "NombreOficial": "Euro Llanogrande",
+      "OptionValue": "11",
+      "call_center_name": "LLANOGRANDE",
+      "lat": 4.913614,
+      "lon": -74.097612
+    },
+    {
+      "Municipio": "Rionegro",
+      "Direccion": "Calle 47 # 55-44",
+      "NombreOficial": "Euro GuadalcanaI",
+      "OptionValue": "8",
+      "call_center_name": "GUADALCANAL",
+      "lat": 6.151979,
+      "lon": -75.37885
+    },
+    {
+      "Municipio": "Bello",
+      "Direccion": "Diagonal 55 # 36-90, Centro Comercial Niquía",
+      "NombreOficial": "Euro Niquía",
+      "OptionValue": "13",
+      "call_center_name": "NIQUIA",
+      "lat": 6.345968,
+      "lon": -75.532118
+    },
+    {
+      "Municipio": "La Estrella",
+      "Direccion": "Calle 75 Sur # 50-45, Centro Comercial Terracina",
+      "NombreOficial": "Euro Terracina",
+      "OptionValue": "20",
+      "call_center_name": "TERRACINA",
+      "lat": 6.163395,
+      "lon": -75.642178
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Calle 1A Sur # 65-100",
+      "NombreOficial": "Euro Palmas",
+      "OptionValue": "14",
+      "call_center_name": "PALMAS",
+      "lat": 6.201392,
+      "lon": -75.56979
+    },
+    {
+      "Municipio": "Barranquilla",
+      "Direccion": "Carrera 53 # 125-550",
+      "NombreOficial": "Euro Rosales",
+      "OptionValue": "19",
+      "call_center_name": "ROSALES",
+      "lat": 11.024842,
+      "lon": -74.855547
+    },
+    {
+      "Municipio": "Barranquilla",
+      "Direccion": "Calle 30 # 13-65",
+      "NombreOficial": "Euro Carnaval",
+      "OptionValue": "15",
+      "call_center_name": "CARNAVAL",
+      "lat": 10.95103,
+      "lon": -74.786661
+    },
+    {
+      "Municipio": "Montería",
+      "Direccion": "Calle 29 # 20-337, Local Ancla 2",
+      "NombreOficial": "Euro Nuestro",
+      "OptionValue": "16",
+      "call_center_name": "LO NUESTRO",
+      "lat": 8.767455,
+      "lon": -75.900314
+    },
+    {
+      "Municipio": "Montería",
+      "Direccion": "Carrera 6 # 65-24",
+      "NombreOficial": "Euro Places",
+      "OptionValue": "17",
+      "call_center_name": "PLACES",
+      "lat": 8.776424,
+      "lon": -75.863879
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Calle 14 # 30-300, Centro Comercial MiiXY MALL",
+      "NombreOficial": "Euro MiiXY Mall",
+      "OptionValue": "23",
+      "call_center_name": "MIIXY MALL",
+      "lat": 6.213863,
+      "lon": -75.563042
+    },
+    {
+      "Municipio": "Medellín",
+      "Direccion": "Carrera 65G # 33 - 35",
+      "NombreOficial": "Euro Salomón",
+      "OptionValue": "24",
+      "call_center_name": "SALOMON",
+      "lat": 6.221495,
+      "lon": -75.586296
+    },
+     {
+      "Municipio": "Medellín",
+      "Direccion": "Cl. 71 #65 - 150",
+      "NombreOficial": "Euro Florida",
+      "OptionValue": "9",
+      "call_center_name": "FLORIDA",
+      "lat": 6.271052323314583,
+      "lon": -75.57768086404296
+    },
+     {
+      "Municipio": "Envigado",
+      "Direccion": "Zona 7",
+      "NombreOficial": "Euro Florida",
+      "OptionValue": "22",
+      "call_center_name": "MURANO",
+      "lat": 6.167686357428787,
+      "lon": -75.58837408231449
+    }
+  ],
+
+  "metodos_pago": [
+    { "value": "EFECTIVO", "label": "Efectivo" },
+    { "value": "TRANSFERENCIA", "label": "Transferencia" },
+    { "value": "CREDITO", "label": "Tarjeta de Credito" },
+    { "value": "DEBITO", "label": "Tarjeta Debito" },
+    { "value": "CREDITO EURO", "label": "Tarjeta de Credito Euro" },
+    { "value": "CLIENTE CREDITO", "label": "Cliente CREDITO" }
+  ],
+  "canales": [
+    { "value": "CALL CENTER", "label": "CALL CENTER" },
+    { "value": "WHATSAPP", "label": "WHATSAPP" },
+    { "value": "EMAIL", "label": "EMAIL" },
+    { "value": "PAGINA WEB", "label": "PAGINA WEB" }
+  ],
+  "tipos_entrega": [
+    { "value": "NORMAL", "label": "DOMICILIO" },
+    { "value": "PASO POR EL", "label": "PASO POR EL" },
+    { "value": "RESIDENCIA", "label": "RESIDENCIA" }
+  ],
+  "franjas_entrega": [
+    { "value": "De 8am a 12pm", "label": "De 8am a 12pm" },
+    { "value": "De 12pm a 3pm", "label": "De 12pm a 3pm" },
+    { "value": "De 3pm a 6pm", "label": "De 3pm a 6pm" }
+  ],
+  "tipo_id":[
+    { "value": "CC", "label": "Cédula de Ciudadanía" },
+    { "value": "CE", "label": "Cédula de Extranjería" },
+    { "value": "PA", "label": "Pasaporte" }
+  ]
+}
